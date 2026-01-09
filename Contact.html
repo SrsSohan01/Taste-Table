@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact</title>
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- nav start -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+      <i class="fa-solid fa-utensils ms-4"></i>
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Taste & Table</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavAltMarkup"
+          aria-controls="navbarNavAltMarkup"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-nav ms-auto">
+            <a class="nav-link active" aria-current="page" href="Home.html"
+              >Home</a
+            >
+            <a class="nav-link" href="About.html">About-Us</a>
+            <a class="nav-link" href="Contact.html">Contact-Us</a>
+            <a class="nav-link" href="FAQ.html">FAQ</a>
+            <a href=""><i class="fa-solid fa-cart-plus fs-2"></i></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- nav end -->
+    <!-- contact us  -->
+    <div class="container">
+      <form>
+        <div class="mb-3">
+          <label for="exampleFormControlTextarea1" class="form-label"
+            >Address</label
+          >
+          <textarea
+            class="form-control"
+            id="exampleFormControlTextarea1"
+            rows="3"
+          ></textarea>
+        </div>
+        <div class="mb-3">
+          <label for="exampleInputEmail1" class="form-label"
+            >Email address</label
+          >
+          <input
+            type="email"
+            class="form-control"
+            id="exampleInputEmail1"
+            aria-describedby="emailHelp"
+          />
+          <div id="emailHelp" class="form-text">
+            We'll never share your email with anyone else.
+          </div>
+        </div>
+        <!-- <div class="mb-1">
+          <label for="text" class="form-label"
+            >Phone Number</label
+          >
+          <input
+            type="number"
+            class="form-control"
+          />
+        </div> -->
+        <div class="mb-3">
+          <label for="exampleInputPassword1" class="form-label"
+            >Phone Number</label
+          >
+          <input type="tel" class="form-control" id="exampleInputPassword1" />
+        </div>
+        <button type="submit" class="btn btn-primary" onclick="popup()">
+          Submit
+        </button>
+      </form>
+    </div>
+
+    <!-- contact end  -->
+
+    <!-- foter st -->
+    <footer class="mt-4">
+      <div class="container-fluid text-light text-center py-1 bg-dark">
+        <p>
+          &copy; <span id="year"></span> | Current Date & Time:
+          <span id="clock"></span>
+        </p>
+        <a href="https://www.google.com/" target="_blank">
+          <img src="images/google.png" alt="" height="20px" width="20px">
+        </a>
+        <p class="pt-1">Thanks for visit our website</p>
+      </div>
+    </footer>
+    <!-- foter end -->
+    <!-- java link -->
+    <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="java.js"></script>
+  </body>
+</html>

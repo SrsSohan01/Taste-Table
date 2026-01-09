@@ -1,0 +1,73 @@
+body{
+   background-color: rgba(226, 212, 239, 0.315);
+}
+nav{
+    background-color: rgba(70, 231, 231, 0.484);
+}
+.navbar-nav a:hover{
+    background-color: rgb(225, 2, 241);
+    border-radius: 40px;
+
+}
+.text{
+    color: rgba(27, 105, 132, 0.484);
+    background-color: rgb(249, 203, 65);
+    border-radius: 30px;
+    margin-top: 15px;
+}
+footer{
+    background-color: rgb(0, 0, 0);
+    color: rgb(232, 237, 241);
+}
+.details{
+    margin-top: 15px;
+}
+i{
+    color: rgb(255, 215, 0);
+}
+.list{
+    margin-top: 20px;
+    background-color: rgb(166, 199, 228);
+    border-radius: 20px;
+}
+.hover:hover{
+    color: rgb(137, 11, 254);
+}
+.class{
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.detail{
+    margin-top:20px;
+    margin-bottom:20px;
+}
+.Date{
+    color: rgb(46, 134, 234);
+}
+.col{
+    background-color: rgb(255, 240, 71);
+    border-radius: 20px;
+    justify-content: center;
+}
+.Google{
+    color: rgb(195, 239, 239);
+}
+.img {
+  transition: 0.3s;
+  background-color: rgb(255, 4, 25);
+}
+
+.card {
+  overflow: hidden;
+  transition: 0.3s ease;
+  border-radius: 12px;
+}
+
+.card img {
+  transition: 0.4s ease;
+}
+
+/* zoom image */
+.card:hover img {
+  transform: scale(1.1);
+}
